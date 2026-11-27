@@ -1,0 +1,8 @@
+{
+  "name": "N:EV — Future Digital Studio",
+  "description": "Futuristic technology and creative engineering studio exploring artificial intelligence, 3D emotion, and intelligent digital experiences.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
